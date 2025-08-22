@@ -25,6 +25,7 @@ from dataclasses import dataclass
 import pickle
 import json
 import copy
+import multiprocessing as mp
 
 from game_logic import GoGame
 from ai.neural_net import GoNeuralNetwork, create_efficient_go_net # <- с 'ai.'
